@@ -1,0 +1,249 @@
+/* custom.css */
+:root {
+    --color1: #0c5355;
+    /* --secondary: #8ca8a9; */
+    --secondary: #47aeb2;
+    --combo: #203a4a;
+    --combo-l: #4c88ad;
+    --color2: #181818;
+    --color3: #ffffff;
+    --background: #ebebeb;
+    --bs-border-radius: 0.75rem;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.teal{
+    color: var(--color1);
+}
+.gray{
+    background-color: var(--background);
+}
+.main-color{
+    background-color: var(--color1);
+    color: white;
+}
+.main-color-lite{
+    background-color: var(--secondary);
+    color: white;
+}
+.secondary-color{
+    background-color: var(--combo);
+    color: white;
+}
+.secondary-color-2{
+    background-color: var(--combo-l);
+    color: white;
+}
+.outer-padding {
+    padding: 40px 0;
+}
+
+.inner-padding {
+    padding: 20px 0;
+}
+
+.navbar-brand strong{
+    color: var(--color1);
+}
+.navbar-nav li a {
+    color: var(--color1) !important;
+}
+
+.badge-clr {
+    background-color: var(--color1);
+    color: var(--color3);
+}
+
+.hero-heading {
+    color: var(--color1);
+}
+
+.hero-para {
+    color: var(--color2);
+}
+
+.solid-button {
+    background-color: var(--color1);
+    color: var(--color3);
+}
+
+.solid-button:hover {
+    background-color: #0f7275;
+    color: var(--color3)
+}
+
+.outline-button {
+    background: transparent;
+    color: var(--color2);
+    border: 2px solid var(--color1);
+}
+
+.outline-button:hover {
+    background: var(--color1);
+    color: white;
+}
+
+.hover-outline:hover{
+    background-color: #083c3e;
+    color: white !important;
+}
+
+.hero-heading {
+    width: 100%;
+}
+
+.hero-tabs h3{
+    color: var(--color1);
+}
+.hero-tabs small{
+    color: var(--color1);
+}
+
+.consulting-service-section{
+    /* background-color: #052122; */
+    background-color: #558788;
+}
+.consulting-service-section-card2{
+    background-color: var(--color1);
+    color: var(--color3);
+}
+.consulting-service-section .icon-width{
+    background-color: #86a9aa;
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+}
+.consulting-service-section:child .icon-width{
+    background-color: #86a9aa;
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+}
+.team-sec-text{
+    color: var(--color1);
+}
+.footer{
+    background-color: var(--color1);
+}
+.footer-content h2 span{
+    color: #86a9aa;
+    font-style: italic;
+}
+.icon-width{
+    background-color: #86a9aa;
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+}
+/* Owl Carousel Custom Navigation Buttons Color */
+.owl-carousel .owl-nav button.owl-prev, 
+.owl-carousel .owl-nav button.owl-next {
+    background-color: #0c5355 !important; /* Tera pasandeeda color */
+    color: white !important;
+    width: 40px;
+    height: 40px;
+    border-radius: 50% !important; /* Gol buttons ke liye */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    transition: 0.3s ease;
+}
+
+/* Buttons ki positioning */
+.owl-carousel .owl-nav button.owl-prev {
+    left: -20px;
+}
+.owl-carousel .owl-nav button.owl-next {
+    right: -20px;
+}
+
+/* Hover effect */
+.owl-carousel .owl-nav button:hover {
+    background-color: #083c3e !important; /* Thora dark shade hover ke liye */
+}
+/******************************* LOGIN PAGE *******************************/
+.login-wrapper{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.login-card{
+    background-color: #0f7275;
+    max-width: 400px;
+    width: 100%;
+}
+.login-card button{
+    width: 100%;
+}
+.login-icon-width{
+    background-color: #0c525541;
+    width: 80px;
+    height: 40px;
+    flex-shrink: 0;
+}
+/* Personal portfolio page */
+.pp-hero-tape .tape{
+    display: flex;
+    align-items: center;
+    background-color: var(--color1);
+    height: 50px;
+    color: var(--color3);
+}
+.testimonials .testimonials-cards{
+    background-color: var(--color1);
+    color: var(--color3);
+}
+.navbar-text ul li a{
+    color: white !important;
+}
+/******************************* LANDING PAGE *******************************/
+.hero-img {
+  background-image: url('../images/office.jpg');
+  min-height: 400px;
+  background-position: center;
+  background-size: cover;
+}
+.sub-hb h2{
+    /* color: var(--color1); */
+    font-weight: bold;
+}
+.sub-hb span{
+    font-weight: bold;
+    color: var(--color1);
+}
+.text-and-qr h1{
+    font-weight: 500;
+    color: var(--color1);
+}
+.text-and-qr span{
+    font-weight: 500;
+    color: var(--color1);
+}
+.table-bar th{
+    background-color: var(--color1);
+    color: var(--color3);
+    font-weight: bold;
+}
+.prescription button:hover{
+    background-color: #083c3e;
+    color: white;
+}
+/******************************* DETAIL PAGE SIDEBAR *******************************/
+.sidebar-link{
+    text-decoration:none;
+    color:var(--color1);
+    display:block;
+}
+.sidebar-link:hover{
+    color:#47aeb2;
+}

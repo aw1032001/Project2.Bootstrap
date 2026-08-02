@@ -1,0 +1,27 @@
+@media screen and (min-width: 200px) and (max-width: 991px) {
+    .badge-clr {
+        font-size: 10px;
+    }
+
+    .hero-heading {
+        font-size: 2rem;
+    }
+
+    .hero-para {
+        font-size: 1rem;
+    }
+
+    .solid-button {
+        font-size: 1rem;
+    }
+}
+@media screen and (min-width: 200px) and (max-width: 767px) {
+    .solid-button {
+        width: 100%;
+        display: block;
+    }
+    .outline-button {
+        width: 100%;
+        display: block;
+    }
+}
